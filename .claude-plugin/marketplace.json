@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "session-orchestrator-lite",
+  "owner": {
+    "name": "Bernhard Goetzendorfer",
+    "email": "office@gotzendorfer.at",
+    "url": "https://gotzendorfer.at"
+  },
+  "metadata": {
+    "description": "Working methods for coding agents from session-orchestrator, plus a read-only documentation server. grill: stress-test a plan or design one question at a time against the real code. eli5: explain a result in plain words without dropping a fact. deepen: make a task deeper, not bigger, with an outside judge for the result. debug: find the root cause of a bug in four phases before any fix. The server searches the Session Orchestrator docs, checks a Session Config block, lists skills and returns release notes. No hooks.",
+    "version": "5.22.0"
+  },
+  "plugins": [
+    {
+      "name": "session-orchestrator-lite",
+      "source": "./",
+      "description": "Working methods for coding agents from session-orchestrator, plus a read-only documentation server. grill: stress-test a plan or design one question at a time against the real code. eli5: explain a result in plain words without dropping a fact. deepen: make a task deeper, not bigger, with an outside judge for the result. debug: find the root cause of a bug in four phases before any fix. The server searches the Session Orchestrator docs, checks a Session Config block, lists skills and returns release notes. No hooks.",
+      "author": {
+        "name": "Bernhard Goetzendorfer",
+        "email": "office@gotzendorfer.at",
+        "url": "https://gotzendorfer.at"
+      },
+      "homepage": "https://session-orchestrator.com",
+      "repository": "https://github.com/Kanevry/session-orchestrator-lite",
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "planning",
+        "debugging",
+        "documentation",
+        "mcp"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

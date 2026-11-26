@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "session-orchestrator": {
+      "type": "http",
+      "url": "https://mcp.session-orchestrator.com/mcp"
+    }
+  }
+}
