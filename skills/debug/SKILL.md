@@ -5,7 +5,6 @@ description: >-
   systematic debugging process before proposing any fix. Iron Law: NO FIXES WITHOUT ROOT CAUSE
   INVESTIGATION FIRST. Produces a `.orchestrator/debug/` artifact the fix must reference.
 model: inherit
-color: red
 user-invocable: true
 argument-hint: "[bug-description-or-issue-ref]"
 ---
